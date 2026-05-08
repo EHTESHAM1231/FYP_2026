@@ -1,0 +1,52 @@
+# ── Virtual Environment ──────────────────────────────────────────────
+# NEVER push — contains hardcoded absolute paths from the creating machine
+.venv/
+venv/
+env/
+ENV/
+
+# ── Runtime Data (auto-created by app.py via os.makedirs) ────────────
+uploads/
+versions/
+reports/
+
+# ── Python Bytecode ───────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# ── Secrets ───────────────────────────────────────────────────────────
+secrets.py
+credentials.py
+
+# ── IDE & Editor ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS Generated ──────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Logs & Temp Files ─────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+
+# ── Markdown & Docs (not pushed per project rules) ───────────────────
+*.md
+
+# ── Environment files (not pushed per project rules) ─────────────────
+.env
+.env.*
+*.env
+
+# ── Misnamed/broken folders ───────────────────────────────────────────
+{static/
